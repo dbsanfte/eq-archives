@@ -1,0 +1,1 @@
+<A HREF="http://www.lune-noire.net/cgi/mankind/mkpub/banner/ads.pl?banner=mkbourse_wa;time=1006103903" TARGET="_blank"><IMG SRC="http://www.multimania.com/mkpub/banner/mkbourse.gif" HEIGHT=60 WIDTH=486 ALT="" BORDER=0></A>

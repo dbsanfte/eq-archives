@@ -1,0 +1,2 @@
+/* APPEL FRAMESET */
+if (top.frames.length == 0 && (window.name != 'w_contenu' || window.name != 'w_service')){ top.location = 'http://www.wanadoo.fr/bin/frame2.cgi?u='+ escape(document.location.href);}
